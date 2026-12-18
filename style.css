@@ -1,0 +1,93 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background: #f1f5f7;
+    color: #e47483;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+h1 {
+    color: #e47483;
+    margin-top: 0;
+}
+
+a {
+    color: #e47483;
+}
+
+.btn {
+    display: inline-block;
+    background: #e47483;
+    color: white;
+    padding: 11px 16px;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    margin: 5px 0 15px;
+}
+
+.btn:hover {
+    background: #e47483;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #e47483;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background: #f4f8fa;
+}
+
+input, select {
+    width: 100%;
+    padding: 11px;
+    margin: 7px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form {
+    max-width: 600px;
+}
+
+.hapus {
+    background: #dc3545;
+    color: white;
+    padding: 8px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.edit {
+    background: #d9f0f4;
+    padding: 8px;
+    text-decoration: none;
+    border-radius: 4px;
+}
